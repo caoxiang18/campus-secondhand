@@ -3,8 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from config import settings
 from database import Base, engine
-from routers import auth, category
-
+from routers import auth, category, product
 import models
 
 
@@ -28,6 +27,7 @@ app.add_middleware(
 
 app.include_router(auth.router, prefix="/api")
 app.include_router(category.router, prefix="/api")
+app.include_router(product.router, prefix="/api")
 
 @app.get("/")
 def root():
