@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+backend/venv/
+.env
+.env.*
+backend/.env
+*.sqlite3
+
+# FastAPI uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# PyCharm
+.idea/
+
+# Vue / Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
