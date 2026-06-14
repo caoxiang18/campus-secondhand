@@ -23,3 +23,15 @@ export function updateProductApi(productId, data) {
 export function offShelfProductApi(productId) {
   return request.put(`/products/${productId}/off-shelf`)
 }
+
+export function getAdminProductListApi(params) {
+  return request.get('/products/admin/all', { params })
+}
+
+export function approveProductApi(productId) {
+  return request.put(`/products/${productId}/approve`)
+}
+
+export function rejectProductApi(productId, data) {
+  return request.put(`/products/${productId}/reject`, data)
+}
