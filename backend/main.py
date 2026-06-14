@@ -4,7 +4,7 @@ from fastapi.staticfiles import StaticFiles
 
 from config import settings
 from database import Base, engine
-from routers import auth, category, product, order, favorite, message, upload
+from routers import auth, category, product, order, favorite, message, upload, user
 import models
 
 
@@ -33,6 +33,7 @@ app.include_router(order.router, prefix="/api")
 app.include_router(favorite.router, prefix="/api")
 app.include_router(message.router, prefix="/api")
 app.include_router(upload.router, prefix="/api")
+app.include_router(user.router, prefix="/api")
 
 @app.get("/")
 def root():
